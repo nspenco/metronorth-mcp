@@ -2,6 +2,11 @@
 
 All notable project changes are summarized here.
 
+## Unreleased
+
+- Upgraded `adm-zip` to 0.6, `zod` to 4 and `zod-validation-error` to 5, and refreshed the lockfile, to clear every `npm audit` finding in the production dependencies.
+- Tools, inputs and results are unchanged. The wording of `invalid_arguments` and startup configuration errors changes with `zod` 4, and `Infinity` is no longer accepted for numeric environment settings.
+
 ## 2.3.0 - 2026-07-02
 
 - Added transfer-aware trip planning: `plan_metro_north_trip` now returns one-transfer itineraries (via the MTA's guaranteed timed connections at hub stations) when direct trains don't fill the request, with per-leg realtime and a `connection_at_risk` flag when the arriving train's delay may miss the transfer. Transfer legs are formatted like direct options, and `alternate_options` holds only direct alternates so transfers are never duplicated.

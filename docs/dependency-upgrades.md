@@ -60,8 +60,6 @@ The majors currently held back, with the reason each is deferred:
 
 | Package | Held at | Latest major | Why deferred |
 | --- | --- | --- | --- |
-| `zod` | 3.x | 4.x | Breaking parse/error API; used across tool input schemas. Highest-effort; warrants its own deliberate migration. |
-| `zod-validation-error` | 3.x | 5.x | Couples to `zod`; upgrade together with the `zod` 4 migration. |
 | `eslint` | 9.x | 10.x | Flat config already in place, so mostly mechanical; low risk when scheduled. |
 | `typescript` | 5.x | 6.x | Compiler major; re-run typecheck/build and review new diagnostics. |
 | `pino` | 9.x | 10.x | Logging major; re-check structured logging and transport behavior. |
