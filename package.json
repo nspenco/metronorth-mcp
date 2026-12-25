@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NelsonSpencer/metronorth-mcp.git"
+    "url": "git+https://github.com/nspenco/metronorth-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/NelsonSpencer/metronorth-mcp/issues"
+    "url": "https://github.com/nspenco/metronorth-mcp/issues"
   },
-  "homepage": "https://github.com/NelsonSpencer/metronorth-mcp#readme",
+  "homepage": "https://github.com/nspenco/metronorth-mcp#readme",
   "files": [
     "build",
     ".env.example",

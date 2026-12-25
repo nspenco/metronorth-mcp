@@ -7,8 +7,8 @@ server. stdio remains the default; existing stdio MCP clients are unaffected.
 
 The endpoint is a generic Streamable HTTP MCP server with no host-specific code. This
 stays a local, user-run capability, not a maintainer-operated endpoint. See
-[GOVERNANCE.md](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/GOVERNANCE.md)
-and [SECURITY.md](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/SECURITY.md)
+[GOVERNANCE.md](https://github.com/nspenco/metronorth-mcp/blob/main/GOVERNANCE.md)
+and [SECURITY.md](https://github.com/nspenco/metronorth-mcp/blob/main/SECURITY.md)
 for the project model.
 
 ## Quick start
@@ -118,7 +118,7 @@ Hosting this behind a public HTTPS URL is outside the default project model. If 
 that way, you own the wrapper's security: terminate TLS, require a bearer token, restrict the
 `Host` / `Origin` allow-lists to what your proxy actually sends, add rate limiting, and keep
 the deployment private. See
-[SECURITY.md](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/SECURITY.md).
+[SECURITY.md](https://github.com/nspenco/metronorth-mcp/blob/main/SECURITY.md).
 
 ## Connecting remote MCP hosts
 

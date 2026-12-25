@@ -1,6 +1,6 @@
 # Metro-North MCP Server
 
-[![CI](https://github.com/NelsonSpencer/metronorth-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/NelsonSpencer/metronorth-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/nspenco/metronorth-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/nspenco/metronorth-mcp/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/metronorth-mcp)](https://www.npmjs.com/package/metronorth-mcp)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Node.js 22+](https://img.shields.io/badge/node-%3E%3D22-339933.svg)
@@ -41,7 +41,7 @@ npx -y metronorth-mcp
 GitHub install:
 
 ```bash
-npx -y --package github:NelsonSpencer/metronorth-mcp metronorth-mcp
+npx -y --package github:nspenco/metronorth-mcp metronorth-mcp
 ```
 
 Use `metronorth` as the MCP server name.
@@ -199,7 +199,7 @@ Prompts:
 ## Local Development
 
 ```bash
-git clone https://github.com/NelsonSpencer/metronorth-mcp.git
+git clone https://github.com/nspenco/metronorth-mcp.git
 cd metronorth-mcp
 npm install
 cp .env.example .env
@@ -302,7 +302,7 @@ Other assistants and hosts connect the same way: a tunnel to the loopback URL, o
 
 ### Security
 
-The transport binds `127.0.0.1` by default and enables DNS-rebinding protection. It fails closed: binding a non-loopback address (for example `--host 0.0.0.0`) without a token is refused at startup. Set `--token` (or `MCP_HTTP_TOKEN`) for any exposure beyond loopback, and keep tunnel URLs and tokens private. See [SECURITY.md](SECURITY.md) and the full [HTTP transport reference](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/docs/http-transport.md).
+The transport binds `127.0.0.1` by default and enables DNS-rebinding protection. It fails closed: binding a non-loopback address (for example `--host 0.0.0.0`) without a token is refused at startup. Set `--token` (or `MCP_HTTP_TOKEN`) for any exposure beyond loopback, and keep tunnel URLs and tokens private. See [SECURITY.md](SECURITY.md) and the full [HTTP transport reference](https://github.com/nspenco/metronorth-mcp/blob/main/docs/http-transport.md).
 
 ## Development Checks
 
@@ -353,9 +353,9 @@ docker-compose logs -f metronorth-mcp
 - [Support](SUPPORT.md)
 - [Governance](GOVERNANCE.md)
 - [Security](SECURITY.md)
-- [HTTP transport reference](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/docs/http-transport.md)
-- [Dependency upgrades](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/docs/dependency-upgrades.md)
-- [Socket triage](https://github.com/NelsonSpencer/metronorth-mcp/blob/main/docs/socket-triage.md)
+- [HTTP transport reference](https://github.com/nspenco/metronorth-mcp/blob/main/docs/http-transport.md)
+- [Dependency upgrades](https://github.com/nspenco/metronorth-mcp/blob/main/docs/dependency-upgrades.md)
+- [Socket triage](https://github.com/nspenco/metronorth-mcp/blob/main/docs/socket-triage.md)
 - [Changelog](CHANGELOG.md)
 
 ## License
